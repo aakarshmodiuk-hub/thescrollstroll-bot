@@ -123,11 +123,39 @@ if voice_filters:
         f"duration=first:normalize=0,alimiter=limit=0.95:level=false[audio]")
 else:
     filters.append("[original]anull[audio]")
+# Optional background music: put bg.mp3 (or .wav / .m4a / .mp4) in room914/music/.
+audio_out = "[audio]"
+music = next((p for p in (ROOT / "music" / f"bg.{ext}"
+              for ext in ("mp3", "wav", "m4a", "mp4")) if p.exists()), None)
+if music:
+    position = inputs.count("-i")
+    inputs += ["-stream_loop", "-1", "-i", str(music)]
+    # Music dips under the narrator and during clip 3 (the phone voice).
+    quiet = list(windows)
+    for q in config.get("music_quiet", [{"clip": 3, "start": 0, "end": 7}]):
+        if q["clip"] <= len(lengths):
+            begin = sum(lengths[:q["clip"] - 1])
+            quiet.append((begin + q["start"],
+                          begin + min(q["end"], lengths[q["clip"] - 1])))
+    chain = (f"[{position}:a]atrim=duration={offset},asetpts=PTS-STARTPTS,"
+             f"loudnorm=I={config.get('music_loudness', -30)}:TP=-3:LRA=7,"
+             "aresample=48000,aformat=channel_layouts=stereo")
+    if quiet:
+        during = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in quiet)
+        chain += f",volume=0.45:enable='{during}'"
+    chain += (f",afade=t=in:d=1,afade=t=out:st={max(0, offset-1.5):.2f}:d=1.5"
+              "[music]")
+    filters.append(chain)
+    filters.append("[audio][music]amix=inputs=2:duration=first:normalize=0,"
+                   "alimiter=limit=0.95:level=false[mixed]")
+    audio_out = "[mixed]"
+    print(f"Adding background music: {music.name}")
+
 filters.append("[joined]ass=captions.ass[video]")
 final = out_dir / f"room914_{episode}.mp4"
 subprocess.run(
     ["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filters),
-     "-map", "[video]", "-map", "[audio]",
+     "-map", "[video]", "-map", audio_out,
      "-c:v", "libx264", "-preset", "medium", "-crf", "20",
      "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final)],
     check=True, cwd=out_dir)
