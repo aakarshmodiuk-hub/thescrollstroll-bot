@@ -9,7 +9,7 @@ on:
         default: "ep01"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -23,6 +23,22 @@ jobs:
         env:
           EPISODE: ${{ inputs.episode }}
         run: python3 room914/build_episode.py "$EPISODE"
+      - name: Save reel to the repo
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          mkdir -p room914/finished
+          cp "room914/output/room914_${EPISODE}.mp4" room914/finished/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f "room914/finished/room914_${EPISODE}.mp4"
+          if git diff --cached --quiet; then
+            echo "Reel unchanged, nothing to commit"
+          else
+            git commit -m "Add Room 914 reel ${EPISODE}"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
       - name: Save finished reel
         uses: actions/upload-artifact@v4
         with:
