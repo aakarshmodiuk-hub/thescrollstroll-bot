@@ -19,6 +19,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install video tools
         run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install narrator voice
+        run: |
+          pip install piper-tts
+          python3 -m piper.download_voices en_US-ljspeech-high --data-dir room914/voices
       - name: Build reel
         env:
           EPISODE: ${{ inputs.episode }}
