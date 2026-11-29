@@ -1,0 +1,31 @@
+name: Room 914 - Build episode
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder name"
+        required: true
+        default: "ep01"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install video tools
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Build reel
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: python3 room914/build_episode.py "$EPISODE"
+      - name: Save finished reel
+        uses: actions/upload-artifact@v4
+        with:
+          name: room914-${{ inputs.episode }}
+          path: room914/output/*.mp4
+          if-no-files-found: error
