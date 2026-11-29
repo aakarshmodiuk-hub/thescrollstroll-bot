@@ -43,5 +43,22 @@
         "text": "The lift just came from the 9th. Ep 2 tomorrow."
       }
     ]
+  ],
+  "narration": [
+    {
+      "clip": 1,
+      "start": 0.8,
+      "text": "It was my first night. At nine fourteen, the phone rang."
+    },
+    {
+      "clip": 2,
+      "start": 0.8,
+      "text": "Room nine fourteen was calling. I should not have answered."
+    },
+    {
+      "clip": 4,
+      "start": 0.8,
+      "text": "This hotel has only eight floors. So where did that lift come from?"
+    }
   ]
 }
