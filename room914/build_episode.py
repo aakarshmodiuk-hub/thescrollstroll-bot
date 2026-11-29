@@ -27,6 +27,12 @@ def probe(path):
     has_audio = any(s["codec_type"] == "audio" for s in streams)
     return float(video["duration"]), has_audio
 
+def probe_audio(path):
+    result = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-of", "csv=p=0", str(path)], check=True, capture_output=True, text=True)
+    return float(result.stdout)
+
 def stamp(seconds):
     cs = round(seconds * 100)
     return f"{cs//360000}:{cs//6000%60:02}:{cs//100%60:02}.{cs%100:02}"
@@ -55,6 +61,33 @@ for i, (clip, captions) in enumerate(zip(clips, config["clips"])):
                           f"{stamp(offset+end)},Cap,,0,0,0,,{text}")
     offset += length
 
+# Optional narration, spoken by the free Piper voice and mixed over the clips.
+VOICE = "en_US-ljspeech-high"
+lengths = [probe(c)[0] for c in clips]
+voice_filters, voice_labels, windows = [], "", []
+for n, line in enumerate(config.get("narration", [])):
+    index = line["clip"] - 1
+    wav = out_dir / f"narration_{n}.wav"
+    subprocess.run(
+        [sys.executable, "-m", "piper", "-m", VOICE,
+         "--data-dir", str(ROOT / "voices"), "-f", str(wav), "--", line["text"]],
+        check=True)
+    spoken = probe_audio(wav)
+    room = lengths[index] - line["start"] - 0.2
+    speed = max(1.0, spoken / room)
+    if speed > 1.25:
+        sys.exit(f"Narration too long for clip {line['clip']}: {line['text']}")
+    start = sum(lengths[:index]) + line["start"]
+    windows.append((start, start + spoken / speed))
+    position = len(clips) + n
+    inputs_extra = ["-i", str(wav)]
+    inputs += inputs_extra
+    voice_filters.append(
+        f"[{position}:a]atempo={speed:.3f},aresample=48000,"
+        f"aformat=channel_layouts=stereo,volume=1.3,"
+        f"adelay={int(start*1000)}:all=1[n{n}]")
+    voice_labels += f"[n{n}]"
+
 # Long lines wrap automatically. MarginV lifts text clear of Instagram's UI.
 ass = """[Script Info]
 ScriptType: v4.00+
@@ -72,7 +105,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 ass_file = out_dir / "captions.ass"
 ass_file.write_text(ass, encoding="utf-8")
 
-filters.append(f"{labels}concat=n={len(clips)}:v=1:a=1[joined][audio]")
+filters.append(f"{labels}concat=n={len(clips)}:v=1:a=1[joined][original]")
+if voice_filters:
+    # Turn the clip sound down only while the narrator is speaking.
+    during = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in windows)
+    filters += voice_filters
+    filters.append(f"[original]volume=0.3:enable='{during}'[bed]")
+    filters.append(
+        f"[bed]{voice_labels}amix=inputs={len(voice_filters)+1}:"
+        f"duration=first:normalize=0,alimiter=limit=0.95:level=false[audio]")
+else:
+    filters.append("[original]anull[audio]")
 filters.append("[joined]ass=captions.ass[video]")
 final = out_dir / f"room914_{episode}.mp4"
 subprocess.run(
