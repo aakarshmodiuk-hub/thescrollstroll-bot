@@ -61,17 +61,24 @@ for i, (clip, captions) in enumerate(zip(clips, config["clips"])):
                           f"{stamp(offset+end)},Cap,,0,0,0,,{text}")
     offset += length
 
-# Optional narration, spoken by the free Piper voice and mixed over the clips.
-VOICE = "en_US-ljspeech-high"
+# Optional narration, spoken by the free Kokoro voice and mixed over the clips.
+# Change these two values (or set "voice" / "voice_speed" in captions.json).
+VOICE = config.get("voice", "af_heart")
+SPEED = config.get("voice_speed", 0.92)
+pipeline = None
+if config.get("narration"):
+    import numpy as np
+    import soundfile as sf
+    from kokoro import KPipeline
+    pipeline = KPipeline(lang_code=VOICE[0])
 lengths = [probe(c)[0] for c in clips]
 voice_filters, voice_labels, windows = [], "", []
 for n, line in enumerate(config.get("narration", [])):
     index = line["clip"] - 1
     wav = out_dir / f"narration_{n}.wav"
-    subprocess.run(
-        [sys.executable, "-m", "piper", "-m", VOICE,
-         "--data-dir", str(ROOT / "voices"), "-f", str(wav), "--", line["text"]],
-        check=True)
+    chunks = [np.asarray(audio) for _, _, audio in
+              pipeline(line["text"], voice=VOICE, speed=SPEED)]
+    sf.write(str(wav), np.concatenate(chunks), 24000)
     spoken = probe_audio(wav)
     room = lengths[index] - line["start"] - 0.2
     speed = max(1.0, spoken / room)
