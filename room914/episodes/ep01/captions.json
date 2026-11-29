@@ -1,0 +1,47 @@
+{
+  "clips": [
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "Why is Room 914 calling?"
+      },
+      {
+        "start": 3,
+        "end": 7,
+        "text": "9:14 PM. My first night."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "I should not have answered."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Don't let him check in."
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "text": "Don't let WHO check in?"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "This hotel has only 8 floors."
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "text": "The lift just came from the 9th. Ep 2 tomorrow."
+      }
+    ]
+  ]
+}
