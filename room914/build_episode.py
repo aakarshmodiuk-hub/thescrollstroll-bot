@@ -123,10 +123,14 @@ if voice_filters:
         f"duration=first:normalize=0,alimiter=limit=0.95:level=false[audio]")
 else:
     filters.append("[original]anull[audio]")
-# Optional background music: put bg.mp3 (or .wav / .m4a / .mp4) in room914/music/.
+# Optional background music: put one .mp3 / .wav / .m4a / .mp4 in room914/music/.
 audio_out = "[audio]"
-music = next((p for p in (ROOT / "music" / f"bg.{ext}"
-              for ext in ("mp3", "wav", "m4a", "mp4")) if p.exists()), None)
+music_dir = ROOT / "music"
+found = sorted(p for p in music_dir.glob("*")
+               if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".mp4"))
+music = found[0] if found else None
+if not music:
+    print(f"::warning::NO BACKGROUND MUSIC: no audio file found in {music_dir}")
 if music:
     position = inputs.count("-i")
     inputs += ["-stream_loop", "-1", "-i", str(music)]
@@ -138,11 +142,11 @@ if music:
             quiet.append((begin + q["start"],
                           begin + min(q["end"], lengths[q["clip"] - 1])))
     chain = (f"[{position}:a]atrim=duration={offset},asetpts=PTS-STARTPTS,"
-             f"loudnorm=I={config.get('music_loudness', -30)}:TP=-3:LRA=7,"
+             f"loudnorm=I={config.get('music_loudness', -22)}:TP=-3:LRA=7,"
              "aresample=48000,aformat=channel_layouts=stereo")
     if quiet:
         during = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in quiet)
-        chain += f",volume=0.45:enable='{during}'"
+        chain += f",volume=0.6:enable='{during}'"
     chain += (f",afade=t=in:d=1,afade=t=out:st={max(0, offset-1.5):.2f}:d=1.5"
               "[music]")
     filters.append(chain)
