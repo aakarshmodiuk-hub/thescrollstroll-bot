@@ -1,0 +1,71 @@
+{
+  "music_loudness": -22,
+  "clips": [
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "This photo is of ME."
+      },
+      {
+        "start": 3,
+        "end": 7,
+        "text": "But the back says: Clara, 1984."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "Clara was my mother."
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "She disappeared. And she wore my pendant."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Then I found the 1984 guest book."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "\"Maya, I know you're reading.\""
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "text": "Who wrote it? Ep 4 tomorrow."
+      }
+    ]
+  ],
+  "narration": [
+    {
+      "clip": 1,
+      "start": 0.6,
+      "text": "I thought it was me. But the back said Clara."
+    },
+    {
+      "clip": 2,
+      "start": 0.6,
+      "text": "Clara was my mother. She disappeared when I was little."
+    },
+    {
+      "clip": 3,
+      "start": 0.6,
+      "text": "Then I saw a guest book from nineteen eighty four."
+    },
+    {
+      "clip": 4,
+      "start": 0.6,
+      "text": "The ink was still wet. It had my name on it."
+    }
+  ],
+  "music_quiet": []
+}
