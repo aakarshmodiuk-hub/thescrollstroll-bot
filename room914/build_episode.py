@@ -1,5 +1,5 @@
 """Join one episode's Flow clips, burn in captions, export a vertical MP4."""
-import json, subprocess, sys
+import json, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -13,10 +13,18 @@ if not captions_file.exists():
     sys.exit(f"Missing {captions_file}")
 config = json.loads(captions_file.read_text(encoding="utf-8"))
 
-clips = [folder / f"{i}.mp4" for i in range(1, len(config["clips"]) + 1)]
-missing = [c.name for c in clips if not c.exists()]
-if missing:
-    sys.exit(f"Missing clips in {folder}: {', '.join(missing)}")
+# Any file names work: clips play in number order (1,2,3,4 or 21,22,23,24).
+def number_order(path):
+    return [(0, int(part), "") if part.isdigit() else (1, 0, part)
+            for part in re.split(r"(\d+)", path.stem.lower()) if part]
+
+clips = sorted((p for p in folder.glob("*") if p.suffix.lower() == ".mp4"),
+               key=number_order)
+needed = len(config["clips"])
+if len(clips) != needed:
+    names = ", ".join(p.name for p in clips) or "none"
+    sys.exit(f"Need exactly {needed} .mp4 clips in {folder}. Found: {names}")
+print("Clip order: " + " -> ".join(p.name for p in clips))
 
 def probe(path):
     result = subprocess.run(
