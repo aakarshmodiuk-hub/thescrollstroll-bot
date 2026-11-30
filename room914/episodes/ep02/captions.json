@@ -1,0 +1,65 @@
+{
+  "clips": [
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "The lift came for me."
+      },
+      {
+        "start": 3,
+        "end": 7,
+        "text": "From a floor that doesn't exist."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "The ninth floor looked frozen in 1984."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Then something moved under Room 914."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "A photo from 1984..."
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "text": "So why am I in it? Ep 3 tomorrow."
+      }
+    ]
+  ],
+  "narration": [
+    {
+      "clip": 1,
+      "start": 0.5,
+      "text": "The lift was waiting for me. I stepped inside."
+    },
+    {
+      "clip": 2,
+      "start": 0.8,
+      "text": "The ninth floor looked frozen in nineteen eighty four."
+    },
+    {
+      "clip": 3,
+      "start": 0.8,
+      "text": "Then something slid out from under room nine fourteen."
+    },
+    {
+      "clip": 4,
+      "start": 0.8,
+      "text": "It was an old photograph. And the woman in it was me."
+    }
+  ],
+  "music_quiet": []
+}
