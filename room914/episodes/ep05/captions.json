@@ -1,0 +1,77 @@
+{
+  "music_loudness": -22,
+  "clips": [
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "He's coming up."
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "Hide. Lock the door."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "She left a tape."
+      },
+      {
+        "start": 1.5,
+        "end": 7,
+        "text": "\"Vale has been stealing from the guests.\""
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "The footsteps stopped."
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "The handle turned."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "He was right behind me."
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "\"You found my tape.\" Ep 6 tomorrow."
+      }
+    ]
+  ],
+  "narration": [
+    {
+      "clip": 1,
+      "start": 0.4,
+      "text": "I ran back inside and bolted the door."
+    },
+    {
+      "clip": 3,
+      "start": 0.4,
+      "text": "The footsteps stopped. Then the handle slowly turned."
+    }
+  ],
+  "music_quiet": [
+    {
+      "clip": 2,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "clip": 4,
+      "start": 0,
+      "end": 7
+    }
+  ]
+}
