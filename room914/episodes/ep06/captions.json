@@ -1,0 +1,72 @@
+{
+  "music_loudness": -22,
+  "clips": [
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "He didn't run. He smiled."
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "I grabbed the phone."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "The front desk answered. In 1984."
+      },
+      {
+        "start": 3,
+        "end": 7,
+        "text": "\"Clara? It's Maya. Your daughter.\""
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "\"Don't let him check in.\""
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "\"Too late. It's 9:14.\""
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "Everything went white. Ep 7 tomorrow."
+      }
+    ]
+  ],
+  "narration": [
+    {
+      "clip": 1,
+      "start": 0.4,
+      "text": "He did not run. He just smiled, and watched me."
+    }
+  ],
+  "music_quiet": [
+    {
+      "clip": 2,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "clip": 3,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "clip": 4,
+      "start": 0,
+      "end": 7
+    }
+  ]
+}
