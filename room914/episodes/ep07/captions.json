@@ -1,0 +1,77 @@
+{
+  "music_loudness": -22,
+  "clips": [
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "1984. The front desk phone rang."
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "Clara listened."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "\"Good evening. I'd like a room.\""
+      },
+      {
+        "start": 3,
+        "end": 7,
+        "text": "She pressed play."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "He heard himself confess."
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "The red light was an alarm."
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3.5,
+        "text": "Vale was gone. Someone stepped out."
+      },
+      {
+        "start": 3.5,
+        "end": 7,
+        "text": "Then the phone rang. Room 915."
+      }
+    ]
+  ],
+  "narration": [
+    {
+      "clip": 1,
+      "start": 0.4,
+      "text": "In nineteen eighty four, a phone rang at the front desk."
+    },
+    {
+      "clip": 3,
+      "start": 0.4,
+      "text": "Clara had pressed the alarm. Mr Vale would never check in again."
+    }
+  ],
+  "music_quiet": [
+    {
+      "clip": 2,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "clip": 4,
+      "start": 0,
+      "end": 7
+    }
+  ]
+}
