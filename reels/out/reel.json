@@ -1,12 +1,12 @@
 {
-  "category": "Meetings that could have been an email",
-  "quote": "You are nodding at a blank screen. One hour spent discussing the agenda. Three separate recaps sent via Slack. We just held a calendar hostage.",
-  "caption": "You are nodding at a blank screen.\n\nWhat was the most useless meeting you attended today?\n\nSave this for the next bad day. Follow @TheScrollStroll.\n\n#corporatehumor #officelife #meetingculture #workmemes #relatable #everydaylife #dailythoughts #relatablecontent #realtalk #reels",
+  "category": "Small things that make a day better",
+  "quote": "You just closed all your tabs. One perfect bite of cold leftovers. A meeting that could be email. Finally reaching Friday at three pm.",
+  "caption": "You just closed all your tabs.\n\nWhat tiny thing saved your day?\n\nSave this for the next bad day. Follow @TheScrollStroll.\n\n#worklife #officememes #smalljoys #adulting #relatable #everydaylife #dailythoughts #relatablecontent #realtalk #reels",
   "hashtags": [
-    "#corporatehumor",
-    "#officelife",
-    "#meetingculture",
-    "#workmemes",
+    "#worklife",
+    "#officememes",
+    "#smalljoys",
+    "#adulting",
     "#relatable",
     "#everydaylife",
     "#dailythoughts",
@@ -14,9 +14,9 @@
     "#realtalk",
     "#reels"
   ],
-  "video_url": "https://raw.githubusercontent.com/aakarshmodiuk-hub/thescrollstroll-bot/main/reels/out/reel.mp4?v=1796973764",
-  "duration_seconds": 10.02,
-  "generated_at": 1796973764,
+  "video_url": "https://raw.githubusercontent.com/aakarshmodiuk-hub/thescrollstroll-bot/main/reels/out/reel.mp4?v=1797015497",
+  "duration_seconds": 10.53,
+  "generated_at": 1797015497,
   "voice": "voiceover",
-  "music": "warm-acoustic.mp3"
+  "music": "quirky-upbeat.mp3"
 }
