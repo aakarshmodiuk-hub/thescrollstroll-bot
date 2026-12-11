@@ -1,11 +1,12 @@
 {
-  "category": "Things we all do when nobody is watching",
-  "quote": "You just rehearsed your future conversation. You practice arguments in the shower. You make faces at your own reflection. You definitely won that imaginary fight.",
-  "caption": "You just rehearsed your future conversation.\n\nWhich fake argument are you winning right now?\n\nFollow @TheScrollStroll for a daily dose of relatable.\n\n#showerthoughts #imaginaryarguments #thescrollstroll #relatable #everydaylife #dailythoughts #relatablecontent #realtalk #reels",
+  "category": "Meetings that could have been an email",
+  "quote": "You are nodding at a blank screen. One hour spent discussing the agenda. Three separate recaps sent via Slack. We just held a calendar hostage.",
+  "caption": "You are nodding at a blank screen.\n\nWhat was the most useless meeting you attended today?\n\nSave this for the next bad day. Follow @TheScrollStroll.\n\n#corporatehumor #officelife #meetingculture #workmemes #relatable #everydaylife #dailythoughts #relatablecontent #realtalk #reels",
   "hashtags": [
-    "#showerthoughts",
-    "#imaginaryarguments",
-    "#thescrollstroll",
+    "#corporatehumor",
+    "#officelife",
+    "#meetingculture",
+    "#workmemes",
     "#relatable",
     "#everydaylife",
     "#dailythoughts",
@@ -13,9 +14,9 @@
     "#realtalk",
     "#reels"
   ],
-  "video_url": "https://raw.githubusercontent.com/aakarshmodiuk-hub/thescrollstroll-bot/main/reels/out/reel.mp4?v=1796929214",
-  "duration_seconds": 8.34,
-  "generated_at": 1796929214,
+  "video_url": "https://raw.githubusercontent.com/aakarshmodiuk-hub/thescrollstroll-bot/main/reels/out/reel.mp4?v=1796973764",
+  "duration_seconds": 10.02,
+  "generated_at": 1796973764,
   "voice": "voiceover",
-  "music": "quirky-upbeat.mp3"
+  "music": "warm-acoustic.mp3"
 }
