@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You know you are tired when...",
     "You really thought you were just browsing.",
     "You have that one coworker ghost.",
     "Your weekend plans vs reality.",
@@ -29,12 +28,12 @@
     "You just rehearsed your future conversation.",
     "You are nodding at a blank screen.",
     "You just closed all your tabs.",
-    "You are dreading tomorrow morning already."
+    "You are dreading tomorrow morning already.",
+    "You are faking your professional voice."
   ],
-  "last_series": "Sunday night feelings, explained",
-  "last_track": "late-night-ambient.mp3",
+  "last_series": "Work-from-home habits nobody admits to",
+  "last_track": "quirky-upbeat.mp3",
   "recent_series": [
-    "Monday morning, explained",
     "Relatable thoughts at 2am",
     "Shopping with a plan vs shopping for real",
     "Things every office has, whether you like it or not",
@@ -48,6 +47,7 @@
     "Things we all do when nobody is watching",
     "Meetings that could have been an email",
     "Small things that make a day better",
-    "Sunday night feelings, explained"
+    "Sunday night feelings, explained",
+    "Work-from-home habits nobody admits to"
   ]
 }
