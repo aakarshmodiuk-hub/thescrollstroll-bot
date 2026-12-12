@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You know it is Monday when...",
     "You know you are tired when...",
     "You really thought you were just browsing.",
     "You have that one coworker ghost.",
@@ -29,12 +28,12 @@
     "You just prioritized a nap over plans.",
     "You just rehearsed your future conversation.",
     "You are nodding at a blank screen.",
-    "You just closed all your tabs."
+    "You just closed all your tabs.",
+    "You are dreading tomorrow morning already."
   ],
-  "last_series": "Small things that make a day better",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Sunday night feelings, explained",
+  "last_track": "late-night-ambient.mp3",
   "recent_series": [
-    "Work-from-home habits nobody admits to",
     "Monday morning, explained",
     "Relatable thoughts at 2am",
     "Shopping with a plan vs shopping for real",
@@ -48,6 +47,7 @@
     "Signs you're officially an adult now",
     "Things we all do when nobody is watching",
     "Meetings that could have been an email",
-    "Small things that make a day better"
+    "Small things that make a day better",
+    "Sunday night feelings, explained"
   ]
 }
