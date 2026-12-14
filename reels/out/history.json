@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You know you are a home cook when.",
     "You have been scrolling for three hours.",
     "You know that notification sound?",
     "Your cat is definitely a bad roommate.",
@@ -29,12 +28,12 @@
     "You are faking your professional voice.",
     "You are nodding at a ghost.",
     "You are staring at the fridge again.",
-    "You just entered the store aimlessly."
+    "You just entered the store aimlessly.",
+    "You are hearing that printer jam again."
   ],
-  "last_series": "Shopping with a plan vs shopping for real",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Things every office has, whether you like it or not",
+  "last_track": "lofi-chill.mp3",
   "recent_series": [
-    "Things nobody tells you about adulthood",
     "Things only people who cook at home understand",
     "Signs you've been on your phone too long",
     "The group chat knows exactly what I mean",
@@ -48,6 +47,7 @@
     "Work-from-home habits nobody admits to",
     "Monday morning, explained",
     "Relatable thoughts at 2am",
-    "Shopping with a plan vs shopping for real"
+    "Shopping with a plan vs shopping for real",
+    "Things every office has, whether you like it or not"
   ]
 }
