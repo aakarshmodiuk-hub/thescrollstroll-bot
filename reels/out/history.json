@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You have been scrolling for three hours.",
     "You know that notification sound?",
     "Your cat is definitely a bad roommate.",
     "You are everyone's human cheat sheet.",
@@ -29,12 +28,12 @@
     "You are nodding at a ghost.",
     "You are staring at the fridge again.",
     "You just entered the store aimlessly.",
-    "You are hearing that printer jam again."
+    "You are hearing that printer jam again.",
+    "You are nodding during the video call."
   ],
-  "last_series": "Things every office has, whether you like it or not",
-  "last_track": "lofi-chill.mp3",
+  "last_series": "Things nobody tells you about adulthood",
+  "last_track": "quirky-upbeat.mp3",
   "recent_series": [
-    "Things only people who cook at home understand",
     "Signs you've been on your phone too long",
     "The group chat knows exactly what I mean",
     "Pets are basically tiny roommates",
@@ -48,6 +47,7 @@
     "Monday morning, explained",
     "Relatable thoughts at 2am",
     "Shopping with a plan vs shopping for real",
-    "Things every office has, whether you like it or not"
+    "Things every office has, whether you like it or not",
+    "Things nobody tells you about adulthood"
   ]
 }
