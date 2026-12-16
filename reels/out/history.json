@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You know that notification sound?",
     "Your cat is definitely a bad roommate.",
     "You are everyone's human cheat sheet.",
     "You know you are an adult now.",
@@ -29,12 +28,12 @@
     "You are staring at the fridge again.",
     "You just entered the store aimlessly.",
     "You are hearing that printer jam again.",
-    "You are nodding during the video call."
+    "You are nodding during the video call.",
+    "You just spent forty dollars on spices."
   ],
-  "last_series": "Things nobody tells you about adulthood",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Things only people who cook at home understand",
+  "last_track": "warm-acoustic.mp3",
   "recent_series": [
-    "Signs you've been on your phone too long",
     "The group chat knows exactly what I mean",
     "Pets are basically tiny roommates",
     "Signs you're the work friend everyone relies on",
@@ -48,6 +47,7 @@
     "Relatable thoughts at 2am",
     "Shopping with a plan vs shopping for real",
     "Things every office has, whether you like it or not",
-    "Things nobody tells you about adulthood"
+    "Things nobody tells you about adulthood",
+    "Things only people who cook at home understand"
   ]
 }
