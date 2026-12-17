@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You know you are an adult now.",
     "You swear your camera was off.",
     "That one hour sync was tragic.",
     "You actually replied all by accident.",
@@ -29,12 +28,12 @@
     "You are nodding during the video call.",
     "You just spent forty dollars on spices.",
     "You just scrolled past your own reflection.",
-    "You are currently pretending to work hard."
+    "You are currently pretending to work hard.",
+    "You are currently being evicted by pets."
   ],
-  "last_series": "The group chat knows exactly what I mean",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Pets are basically tiny roommates",
+  "last_track": "warm-acoustic.mp3",
   "recent_series": [
-    "Signs you're the work friend everyone relies on",
     "Signs you're officially an adult now",
     "Things we all do when nobody is watching",
     "Meetings that could have been an email",
@@ -48,6 +47,7 @@
     "Things nobody tells you about adulthood",
     "Things only people who cook at home understand",
     "Signs you've been on your phone too long",
-    "The group chat knows exactly what I mean"
+    "The group chat knows exactly what I mean",
+    "Pets are basically tiny roommates"
   ]
 }
