@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You are already dreading Monday morning.",
     "You mute your mic for snacks.",
     "You forgot how to speak human.",
     "You are staring at the ceiling again.",
@@ -29,12 +28,12 @@
     "You are currently being evicted by pets.",
     "You are the office's unpaid help desk.",
     "You are organizing your kitchen drawers again.",
-    "You are talking to your plants again."
+    "You are talking to your plants again.",
+    "You are nodding at a screen."
   ],
-  "last_series": "Things we all do when nobody is watching",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Meetings that could have been an email",
+  "last_track": "lofi-chill.mp3",
   "recent_series": [
-    "Small things that make a day better",
     "Sunday night feelings, explained",
     "Work-from-home habits nobody admits to",
     "Monday morning, explained",
@@ -48,6 +47,7 @@
     "Pets are basically tiny roommates",
     "Signs you're the work friend everyone relies on",
     "Signs you're officially an adult now",
-    "Things we all do when nobody is watching"
+    "Things we all do when nobody is watching",
+    "Meetings that could have been an email"
   ]
 }
