@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You forgot how to speak human.",
     "You are staring at the ceiling again.",
     "You go to the store for milk.",
     "You are currently pretending to work.",
@@ -29,12 +28,12 @@
     "You are organizing your kitchen drawers again.",
     "You are talking to your plants again.",
     "You are nodding at a screen.",
-    "You are actually reading your emails today."
+    "You are actually reading your emails today.",
+    "You are mourning your lost weekend."
   ],
-  "last_series": "Small things that make a day better",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Sunday night feelings, explained",
+  "last_track": "late-night-ambient.mp3",
   "recent_series": [
-    "Work-from-home habits nobody admits to",
     "Monday morning, explained",
     "Relatable thoughts at 2am",
     "Shopping with a plan vs shopping for real",
@@ -48,6 +47,7 @@
     "Signs you're officially an adult now",
     "Things we all do when nobody is watching",
     "Meetings that could have been an email",
-    "Small things that make a day better"
+    "Small things that make a day better",
+    "Sunday night feelings, explained"
   ]
 }
