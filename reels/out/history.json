@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "Your cat is definitely judging your outfit.",
     "You are the office human search engine.",
     "You just prioritized a nap over plans.",
     "You just rehearsed your future conversation.",
@@ -29,12 +28,12 @@
     "You are making a grocery list again.",
     "You are nodding at a screen.",
     "You are actually cleaning your inbox now.",
-    "You are staring at raw chicken again."
+    "You are staring at raw chicken again.",
+    "You are arguing with a stranger online."
   ],
-  "last_series": "Things only people who cook at home understand",
-  "last_track": "warm-acoustic.mp3",
+  "last_series": "Signs you've been on your phone too long",
+  "last_track": "lofi-chill.mp3",
   "recent_series": [
-    "The group chat knows exactly what I mean",
     "Pets are basically tiny roommates",
     "Signs you're the work friend everyone relies on",
     "Signs you're officially an adult now",
@@ -48,6 +47,7 @@
     "Shopping with a plan vs shopping for real",
     "Things every office has, whether you like it or not",
     "Things nobody tells you about adulthood",
-    "Things only people who cook at home understand"
+    "Things only people who cook at home understand",
+    "Signs you've been on your phone too long"
   ]
 }
