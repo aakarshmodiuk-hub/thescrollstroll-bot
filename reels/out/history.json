@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You just prioritized a nap over plans.",
     "You just rehearsed your future conversation.",
     "You are nodding at a blank screen.",
     "You just closed all your tabs.",
@@ -29,12 +28,12 @@
     "You are actually cleaning your inbox now.",
     "You are staring at raw chicken again.",
     "You are arguing with a stranger online.",
-    "You are currently pretending to work again."
+    "You are currently pretending to work again.",
+    "You are living with a tiny roommate."
   ],
-  "last_series": "The group chat knows exactly what I mean",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Pets are basically tiny roommates",
+  "last_track": "warm-acoustic.mp3",
   "recent_series": [
-    "Signs you're the work friend everyone relies on",
     "Signs you're officially an adult now",
     "Things we all do when nobody is watching",
     "Meetings that could have been an email",
@@ -48,6 +47,7 @@
     "Things nobody tells you about adulthood",
     "Things only people who cook at home understand",
     "Signs you've been on your phone too long",
-    "The group chat knows exactly what I mean"
+    "The group chat knows exactly what I mean",
+    "Pets are basically tiny roommates"
   ]
 }
