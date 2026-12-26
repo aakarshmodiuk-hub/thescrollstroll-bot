@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You are nodding at a blank screen.",
     "You just closed all your tabs.",
     "You are dreading tomorrow morning already.",
     "You are faking your professional voice.",
@@ -29,12 +28,12 @@
     "You are arguing with a stranger online.",
     "You are currently pretending to work again.",
     "You are living with a tiny roommate.",
-    "You are the office human stapler."
+    "You are the office human stapler.",
+    "You are organizing your kitchen junk drawer."
   ],
-  "last_series": "Signs you're the work friend everyone relies on",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Signs you're officially an adult now",
+  "last_track": "warm-acoustic.mp3",
   "recent_series": [
-    "Things we all do when nobody is watching",
     "Meetings that could have been an email",
     "Small things that make a day better",
     "Sunday night feelings, explained",
@@ -48,6 +47,7 @@
     "Signs you've been on your phone too long",
     "The group chat knows exactly what I mean",
     "Pets are basically tiny roommates",
-    "Signs you're the work friend everyone relies on"
+    "Signs you're the work friend everyone relies on",
+    "Signs you're officially an adult now"
   ]
 }
