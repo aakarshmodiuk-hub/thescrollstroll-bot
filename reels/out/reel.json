@@ -1,12 +1,12 @@
 {
-  "category": "Meetings that could have been an email",
-  "quote": "You are nodding at a blank screen. This meeting started forty minutes ago. My coffee is now room temperature. We just summarized the email invitation.",
-  "caption": "You are nodding at a blank screen.\n\nWhat was the most useless meeting you attended today?\n\nSave this for the next bad day. Follow @TheScrollStroll.\n\n#corporatelife #officelife #coworkers #zoomlife #relatable #everydaylife #dailythoughts #relatablecontent #realtalk #reels",
+  "category": "Small things that make a day better",
+  "quote": "You are fighting a printer again. Warm coffee in a quiet house. A meeting that could be emails. At least the office snacks stayed.",
+  "caption": "You are fighting a printer again.\n\nWhat tiny thing saved your day?\n\nSend this to the friend who gets it. More daily on @TheScrollStroll.\n\n#officelife #corporatedays #smalljoys #workhumor #relatable #everydaylife #dailythoughts #relatablecontent #realtalk #reels",
   "hashtags": [
-    "#corporatelife",
     "#officelife",
-    "#coworkers",
-    "#zoomlife",
+    "#corporatedays",
+    "#smalljoys",
+    "#workhumor",
     "#relatable",
     "#everydaylife",
     "#dailythoughts",
@@ -14,9 +14,9 @@
     "#realtalk",
     "#reels"
   ],
-  "video_url": "https://raw.githubusercontent.com/aakarshmodiuk-hub/thescrollstroll-bot/main/reels/out/reel.mp4?v=1798407498",
-  "duration_seconds": 9.95,
-  "generated_at": 1798407498,
+  "video_url": "https://raw.githubusercontent.com/aakarshmodiuk-hub/thescrollstroll-bot/main/reels/out/reel.mp4?v=1798469773",
+  "duration_seconds": 9.36,
+  "generated_at": 1798469773,
   "voice": "voiceover",
-  "music": "warm-acoustic.mp3"
+  "music": "quirky-upbeat.mp3"
 }
