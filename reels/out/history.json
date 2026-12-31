@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You just spent forty dollars on spices.",
     "You just scrolled past your own reflection.",
     "You are currently pretending to work hard.",
     "You are currently being evicted by pets.",
@@ -29,12 +28,12 @@
     "You are muting yourself to eat chips.",
     "You are opening your work laptop again.",
     "You are googling if jobs are fake.",
-    "You are grocery shopping while hungry."
+    "You are grocery shopping while hungry.",
+    "You are nodding at a ghost."
   ],
-  "last_series": "Shopping with a plan vs shopping for real",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Things every office has, whether you like it or not",
+  "last_track": "lofi-chill.mp3",
   "recent_series": [
-    "Things nobody tells you about adulthood",
     "Things only people who cook at home understand",
     "Signs you've been on your phone too long",
     "The group chat knows exactly what I mean",
@@ -48,6 +47,7 @@
     "Work-from-home habits nobody admits to",
     "Monday morning, explained",
     "Relatable thoughts at 2am",
-    "Shopping with a plan vs shopping for real"
+    "Shopping with a plan vs shopping for real",
+    "Things every office has, whether you like it or not"
   ]
 }
