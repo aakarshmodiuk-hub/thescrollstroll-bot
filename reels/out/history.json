@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You are currently being evicted by pets.",
     "You are the office's unpaid help desk.",
     "You are organizing your kitchen drawers again.",
     "You are talking to your plants again.",
@@ -29,12 +28,12 @@
     "You are grocery shopping while hungry.",
     "You are nodding at a ghost.",
     "You are replying to emails at midnight.",
-    "You are staring at the fridge again."
+    "You are staring at the fridge again.",
+    "You are scrolling through your own likes."
   ],
-  "last_series": "Things only people who cook at home understand",
-  "last_track": "quirky-upbeat.mp3",
+  "last_series": "Signs you've been on your phone too long",
+  "last_track": "lofi-chill.mp3",
   "recent_series": [
-    "The group chat knows exactly what I mean",
     "Pets are basically tiny roommates",
     "Signs you're the work friend everyone relies on",
     "Signs you're officially an adult now",
@@ -48,6 +47,7 @@
     "Shopping with a plan vs shopping for real",
     "Things every office has, whether you like it or not",
     "Things nobody tells you about adulthood",
-    "Things only people who cook at home understand"
+    "Things only people who cook at home understand",
+    "Signs you've been on your phone too long"
   ]
 }
