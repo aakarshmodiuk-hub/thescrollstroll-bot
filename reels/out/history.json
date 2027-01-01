@@ -1,6 +1,5 @@
 {
   "hooks": [
-    "You are currently pretending to work hard.",
     "You are currently being evicted by pets.",
     "You are the office's unpaid help desk.",
     "You are organizing your kitchen drawers again.",
@@ -29,12 +28,12 @@
     "You are googling if jobs are fake.",
     "You are grocery shopping while hungry.",
     "You are nodding at a ghost.",
-    "You are replying to emails at midnight."
+    "You are replying to emails at midnight.",
+    "You are staring at the fridge again."
   ],
-  "last_series": "Things nobody tells you about adulthood",
-  "last_track": "late-night-ambient.mp3",
+  "last_series": "Things only people who cook at home understand",
+  "last_track": "quirky-upbeat.mp3",
   "recent_series": [
-    "Signs you've been on your phone too long",
     "The group chat knows exactly what I mean",
     "Pets are basically tiny roommates",
     "Signs you're the work friend everyone relies on",
@@ -48,6 +47,7 @@
     "Relatable thoughts at 2am",
     "Shopping with a plan vs shopping for real",
     "Things every office has, whether you like it or not",
-    "Things nobody tells you about adulthood"
+    "Things nobody tells you about adulthood",
+    "Things only people who cook at home understand"
   ]
 }
